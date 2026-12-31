@@ -200,11 +200,32 @@ footer{background:#052723;color:#9dbcb4;font-size:.85rem;padding:38px 0 96px}
 footer p{max-width:900px;margin:0 auto 12px;text-align:center}
 footer a{color:#d7eae4}
 
-/* Barra fixa mobile */
-.sticky-cta{display:none;position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(255,253,248,.97);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom));align-items:center;gap:14px;box-shadow:0 -8px 24px rgba(7,51,47,.12)}
-.sticky-cta .p{font-size:.82rem;line-height:1.3;color:var(--muted)}
-.sticky-cta .p b{display:block;color:var(--ink);font-size:1rem}
-.sticky-cta .btn{flex:0 0 auto;white-space:nowrap;padding:13px 22px;font-size:.98rem}
+/* Barra fixa (celular e computador) */
+.sticky-cta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(255,253,248,.97);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom));align-items:center;justify-content:center;gap:28px;box-shadow:0 -8px 24px rgba(7,51,47,.12)}
+.sticky-cta .p{font-size:.86rem;line-height:1.3;color:var(--muted)}
+.sticky-cta .p b{display:block;color:var(--ink);font-size:1.05rem}
+.sticky-cta .btn{flex:0 0 auto;white-space:nowrap;padding:13px 28px;font-size:.98rem}
+
+/* Pop-up: Completo com desconto (abre ao escolher o Essencial) */
+.upsell{position:fixed;inset:0;z-index:120;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(5,32,29,.8)}
+.upsell.aberto{display:flex}
+.upsell-box{position:relative;background:var(--paper);border-radius:22px;max-width:460px;width:100%;max-height:calc(100vh - 36px);overflow:auto;padding:30px 26px 24px;box-shadow:0 30px 70px rgba(0,0,0,.45);text-align:center}
+.upsell-x{position:absolute;top:10px;right:12px;width:40px;height:40px;border:0;background:transparent;color:var(--muted);font-size:1.4rem;cursor:pointer;border-radius:50%}
+.upsell-x:hover{background:var(--cream-2)}
+.upsell-tag{display:inline-block;background:var(--orange);color:#fff;font-weight:800;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;padding:6px 14px;border-radius:999px;margin-bottom:12px}
+.upsell-box h2{font-size:1.45rem;line-height:1.2;color:var(--teal);margin:0 0 8px}
+.upsell-box .up-sub{color:var(--muted);margin:0 0 16px;font-size:.98rem}
+.upsell-price{background:var(--cream);border:1px solid var(--line);border-radius:14px;padding:14px;margin:0 0 16px}
+.upsell-price s{color:var(--muted);font-weight:700;font-size:1rem}
+.upsell-price b{display:block;font-size:2.2rem;line-height:1.1;color:var(--teal-2);font-weight:900;margin-top:2px}
+.upsell-price small{color:var(--muted);font-weight:600}
+.upsell-box ul{list-style:none;margin:0 0 20px;padding:0;text-align:left;display:grid;gap:8px}
+.upsell-box li{display:flex;gap:10px;align-items:flex-start;font-size:.96rem}
+.upsell-box li .ck{color:var(--teal-2);font-weight:900;flex:0 0 auto}
+.upsell-box .btn{display:block;width:100%;padding:16px 18px;font-size:.95rem;line-height:1.25}
+.upsell-no{display:block;margin:14px auto 0;background:none;border:0;color:var(--muted);font:inherit;font-weight:700;font-size:.92rem;text-decoration:underline;cursor:pointer;padding:8px}
+.upsell-no:hover{color:var(--ink)}
+@media(max-width:480px){.upsell-box{padding:26px 18px 20px}.upsell-box h2{font-size:1.28rem}}
 
 /* Lightbox */
 .lightbox{position:fixed;inset:0;z-index:100;background:rgba(5,32,29,.93);display:none;align-items:center;justify-content:center;padding:18px}
@@ -230,7 +251,10 @@ footer a{color:#d7eae4}
   .garantia-box{grid-template-columns:1fr;text-align:center;padding:30px 22px}
   .passos{grid-template-columns:1fr}
   .ficha-card{flex-basis:78vw;max-width:300px}
-  .sticky-cta{display:flex}
+  .sticky-cta{justify-content:space-between;gap:14px}
+  .sticky-cta .p{font-size:.82rem}
+  .sticky-cta .p b{font-size:1rem}
+  .sticky-cta .btn{padding:13px 22px}
   .chip.c1{left:0}.chip.c2{right:0}
   .foto-maca{aspect-ratio:4/3}
   .lightbox .nav{display:none}
@@ -493,8 +517,8 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
           <li><span class="ck">✓</span>Acesso digital imediato (celular, tablet, imprimir)</li>
           <li class="nao"><span class="ck">✕</span>5 bônus (não incluídos neste plano)</li>
         </ul>
-        <!-- CHECKOUT ESSENCIAL: substituir o href="#" pelo link de checkout do plano Essencial -->
-        <a class="btn teal" href="https://forteseditora.online/checkout/?o=miofascial_essencial" data-checkout="essencial">Quero o Essencial</a>
+        <!-- Essencial: ao clicar, abre o pop-up do Completo com desconto (sem JavaScript, vai direto ao checkout) -->
+        <a class="btn teal" id="btn-essencial" href="https://forteseditora.online/checkout/?o=miofascial_essencial" data-checkout="essencial">Quero o Essencial</a>
       </article>
       <article class="plano destaque">
         <span class="selo">Mais completo · com os 5 bônus</span>
@@ -594,10 +618,28 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
   </div>
 </footer>
 
-<!-- Barra fixa (celular) -->
+<!-- Barra fixa (celular e computador) -->
 <div class="sticky-cta">
-  <div class="p"><b>R$ 19,90 a R$ 27,90</b>Pix · acesso imediato · garantia de 7 dias</div>
-  <a class="btn" href="#planos">Ver os planos</a>
+  <div class="p"><b>A partir de R$ 19,90</b>Pagamento único · acesso imediato · garantia de 7 dias</div>
+  <a class="btn" href="#planos">Quero meu acesso</a>
+</div>
+
+<!-- Pop-up: Completo com desconto -->
+<div class="upsell" id="upsell" role="dialog" aria-modal="true" aria-labelledby="upsell-titulo" aria-hidden="true">
+  <div class="upsell-box">
+    <button class="upsell-x" type="button" id="upsell-x" aria-label="Fechar">✕</button>
+    <span class="upsell-tag">Oferta especial</span>
+    <h2 id="upsell-titulo">Espere! Leve o Completo com desconto</h2>
+    <p class="up-sub">Por apenas <strong>R$ 4,00 a mais</strong> que o Essencial, você leva os 120 mapas visuais e os 5 bônus.</p>
+    <div class="upsell-price"><s>De R$ 27,90</s><b>R$ 23,90</b><small>pagamento único</small></div>
+    <ul>
+      <li><span class="ck">✓</span><span><strong>120 mapas visuais</strong> por queixa, em 10 regiões do corpo</span></li>
+      <li><span class="ck">✓</span><span>5 bônus: fichas para o cliente, avaliação expressa, índice dor → músculo, planos de 3 sessões e scripts</span></li>
+      <li><span class="ck">✓</span><span>Acesso imediato e garantia de 7 dias</span></li>
+    </ul>
+    <a class="btn" id="upsell-sim" data-checkout href="https://forteseditora.online/checkout/?o=miofascial_completo_promo">Sim, quero o Completo por R$&nbsp;23,90</a>
+    <a class="upsell-no" id="upsell-nao" data-checkout href="https://forteseditora.online/checkout/?o=miofascial_essencial">Não, quero só o Essencial por R$ 19,90</a>
+  </div>
 </div>
 
 <!-- Lightbox das amostras -->
@@ -646,6 +688,38 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 })();
 </script>
 <script>
+/* Pop-up do Completo com desconto: abre ao clicar em "Quero o Essencial". Fechar (X, fora da caixa ou Esc) deixa a pessoa na página. */
+(function(){
+  var box=document.getElementById('upsell'), btn=document.getElementById('btn-essencial'),
+      sim=document.getElementById('upsell-sim'), x=document.getElementById('upsell-x'), last=null;
+  if(!box||!btn)return;
+  function abrir(e){
+    e.preventDefault(); e.stopPropagation(); last=btn; // stopPropagation: o InitiateCheckout só dispara quando a pessoa escolhe no pop-up
+    box.classList.add('aberto'); box.setAttribute('aria-hidden','false');
+    document.body.style.overflow='hidden'; sim.focus();
+    if(window.fbq)fbq('track','ViewContent',{content_name:'Oferta Completo no pop-up',currency:'BRL',value:23.90});
+  }
+  function fechar(){
+    if(!box.classList.contains('aberto'))return;
+    box.classList.remove('aberto'); box.setAttribute('aria-hidden','true');
+    document.body.style.overflow=''; if(last)last.focus();
+  }
+  btn.addEventListener('click',abrir);
+  x.addEventListener('click',fechar);
+  box.addEventListener('click',function(e){if(e.target===box)fechar();});
+  document.addEventListener('keydown',function(e){
+    if(!box.classList.contains('aberto'))return;
+    if(e.key==='Escape'){fechar();return;}
+    if(e.key==='Tab'){
+      var f=box.querySelectorAll('button,a[href]'); if(!f.length)return;
+      var a=f[0], z=f[f.length-1];
+      if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus();}
+      else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus();}
+    }
+  });
+})();
+</script>
+<script>
 /* Origem do clique: repassa UTMs e fbclid ao checkout e informa por qual botão a pessoa foi (via). Só informativo. */
 (function(){
   var K=['utm_source','utm_medium','utm_campaign','utm_content','utm_term','utm_id','utm_placement','fbclid'],o={};
@@ -661,7 +735,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
     try{
       var u=new URL(a.href);
       Object.keys(o).forEach(function(k){u.searchParams.set(k,o[k]);});
-      u.searchParams.set('via','botao');
+      u.searchParams.set('via',a.id==='upsell-sim'?'popup_sim':a.id==='upsell-nao'?'popup_nao':'botao');
       if(lref)u.searchParams.set('lref',lref);
       a.href=u.toString();
     }catch(e){}
