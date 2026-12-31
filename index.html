@@ -203,7 +203,8 @@ footer a{color:#d7eae4}
 /* Barra fixa (celular e computador) */
 .sticky-cta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(255,253,248,.97);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom));align-items:center;justify-content:center;gap:28px;box-shadow:0 -8px 24px rgba(7,51,47,.12)}
 .sticky-cta .p{font-size:.86rem;line-height:1.3;color:var(--muted)}
-.sticky-cta .p b{display:block;color:var(--ink);font-size:1.05rem}
+.sticky-cta .p b{display:block;color:var(--ink);font-size:1.05rem;white-space:nowrap}
+.sticky-cta .so-cel{display:none}
 .sticky-cta .btn{flex:0 0 auto;white-space:nowrap;padding:13px 28px;font-size:.98rem}
 
 /* Pop-up: Completo com desconto (abre ao escolher o Essencial) */
@@ -254,6 +255,8 @@ footer a{color:#d7eae4}
   .sticky-cta{justify-content:space-between;gap:14px}
   .sticky-cta .p{font-size:.82rem}
   .sticky-cta .p b{font-size:1rem}
+  .sticky-cta .so-pc{display:none}
+  .sticky-cta .so-cel{display:inline}
   .sticky-cta .btn{padding:13px 22px}
   .chip.c1{left:0}.chip.c2{right:0}
   .foto-maca{aspect-ratio:4/3}
@@ -620,7 +623,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 
 <!-- Barra fixa (celular e computador) -->
 <div class="sticky-cta">
-  <div class="p"><b>A partir de R$ 19,90</b>Pagamento único · acesso imediato · garantia de 7 dias</div>
+  <div class="p"><b>A partir de R$ 19,90</b><span class="so-pc">Pagamento único · acesso imediato · garantia de 7 dias</span><span class="so-cel">Garantia de 7 dias</span></div>
   <a class="btn" href="#planos">Quero meu acesso</a>
 </div>
 
