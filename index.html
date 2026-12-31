@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Protocolos Visuais de Liberação Miofascial — 120 protocolos por queixa</title>
+<meta name="description" content="120 protocolos visuais de liberação miofascial organizados pela queixa do cliente: mapa de dor referida, músculo de origem, teste de reconhecimento e passo a passo com pressão, tempo e repetições. No celular, ao lado da maca.">
+<style>
+:root{
+  --teal:#0b4f4a; --teal-2:#0e6b62; --teal-dark:#07332f;
+  --orange:#e0521f; --orange-soft:#fdeee6;
+  --cream:#faf6ee; --cream-2:#f3ead9; --paper:#fffdf8;
+  --ink:#16302c; --muted:#4c5f5a; --line:#e3d9c6;
+  --mint:#e2efec; --amber-bg:#fdf3d8; --red-bg:#fde8e4;
+  --radius:18px; --shadow:0 14px 34px rgba(7,51,47,.14);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+section{padding:64px 0}
+h1{font-size:clamp(1.9rem,4.6vw,3.1rem);line-height:1.12;letter-spacing:-.02em}
+h2{font-size:clamp(1.55rem,3.4vw,2.3rem);line-height:1.18;letter-spacing:-.015em;margin-bottom:14px}
+h3{font-size:1.12rem;line-height:1.3}
+.lead{font-size:1.08rem;color:var(--muted);max-width:760px}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--orange);margin-bottom:14px}
+.center{text-align:center}.center .lead{margin-left:auto;margin-right:auto}
+
+/* Barra superior */
+.topbar{background:var(--teal-dark);color:#eaf4f1;text-align:center;font-size:.86rem;padding:9px 16px}
+.topbar strong{color:#fff}
+
+/* Botões */
+.btn{display:inline-block;background:var(--orange);color:#fff;font-weight:800;font-size:1.05rem;text-decoration:none;padding:16px 34px;border-radius:999px;box-shadow:0 10px 24px rgba(224,82,31,.35);transition:transform .15s ease,box-shadow .15s ease;border:0;cursor:pointer;text-align:center}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(224,82,31,.4)}
+.btn.teal{background:var(--teal);box-shadow:0 10px 24px rgba(11,79,74,.3)}
+.micro{font-size:.88rem;color:var(--muted);margin-top:12px}
+.micro b{color:var(--teal)}
+
+/* Hero */
+.hero{padding:52px 0 64px;background:linear-gradient(180deg,#f6efe0 0%,var(--cream) 100%);overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero .sub{font-size:1.12rem;color:var(--muted);margin:18px 0 22px}
+.hero-bullets{list-style:none;display:grid;gap:10px;margin-bottom:28px}
+.hero-bullets li{display:flex;gap:10px;align-items:flex-start;font-weight:600}
+.hero-bullets .ck{flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--teal);color:#fff;font-size:.8rem;display:flex;align-items:center;justify-content:center;margin-top:2px}
+.mockup{position:relative;min-height:500px}
+.mockup .sheet{position:absolute;width:56%;border-radius:12px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.mockup .sheet.a{left:0;top:34px;transform:rotate(-6deg)}
+.mockup .sheet.b{right:0;top:64px;transform:rotate(5deg)}
+.phone{position:absolute;left:50%;top:0;transform:translateX(-50%);width:min(300px,68%);background:#10201d;border-radius:38px;padding:10px;box-shadow:0 26px 50px rgba(7,51,47,.35);z-index:2}
+.phone img{border-radius:30px;aspect-ratio:1100/1420;object-fit:cover;object-position:top}
+.phone::before{content:"";position:absolute;top:10px;left:50%;transform:translateX(-50%);width:96px;height:20px;background:#10201d;border-radius:0 0 14px 14px;z-index:3}
+.chip{position:absolute;z-index:3;background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:.82rem;font-weight:800;color:var(--teal);box-shadow:var(--shadow);white-space:nowrap}
+.chip.c1{left:-4px;bottom:96px}.chip.c2{right:-4px;bottom:150px}.chip.c3{right:6px;top:6px;background:var(--orange);color:#fff;border-color:var(--orange)}
+
+/* Carrossel */
+.carousel-sec{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.carousel{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:26px 4px 14px;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+.ficha-card{flex:0 0 272px;scroll-snap-align:start;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 8px 22px rgba(7,51,47,.10);cursor:zoom-in;text-align:left;font:inherit;padding:0}
+.ficha-card .cap{display:block;background:var(--teal);color:#fff;padding:10px 14px}
+.ficha-card .cap .reg{font-size:.68rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#ffb59b;display:block}
+.ficha-card .cap .tit{font-weight:800;font-size:.98rem;line-height:1.25;display:block}
+.ficha-card .cap .desc{font-size:.8rem;color:#cfe6e1;display:block;margin-top:2px;line-height:1.35}
+.ficha-card img{width:100%;aspect-ratio:1100/1556;object-fit:cover;object-position:top}
+.ficha-card .zoom{display:block;text-align:center;font-size:.8rem;font-weight:700;color:var(--orange);padding:9px;background:var(--orange-soft)}
+.dots{display:flex;gap:7px;justify-content:center;margin-top:6px}
+.dots span{width:8px;height:8px;border-radius:50%;background:#d8cdb4}
+.dots span.on{background:var(--orange)}
+.hint{text-align:center;color:var(--muted);font-size:.88rem;margin-top:8px}
+
+/* Contraste */
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:34px}
+.vs-col{border-radius:var(--radius);padding:28px}
+.vs-col.sem{background:#f1e9da;border:1px solid var(--line)}
+.vs-col.com{background:var(--teal);color:#eaf4f1;box-shadow:var(--shadow)}
+.vs-col h3{margin-bottom:16px;font-size:1.2rem}
+.vs-col ul{list-style:none;display:grid;gap:13px}
+.vs-col li{display:flex;gap:11px;align-items:flex-start}
+.vs-col .ic{flex:0 0 auto;width:23px;height:23px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.82rem;font-weight:800;margin-top:1px}
+.sem .ic{background:#d9cbae;color:#6b5b38}
+.com .ic{background:var(--orange);color:#fff}
+
+/* É para você */
+.para-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:44px;align-items:center}
+.para-foto{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/5;object-fit:cover;width:100%}
+.para-list{list-style:none;display:grid;gap:14px;margin:22px 0}
+.para-list li{background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--orange);border-radius:12px;padding:14px 18px}
+.scope-note{background:var(--mint);border-radius:12px;padding:16px 18px;font-size:.96rem;color:var(--teal-dark)}
+
+/* CTA intermediário */
+.cta-band{background:var(--teal-dark);color:#fff;text-align:center;padding:52px 0}
+.cta-band h2{color:#fff}
+.cta-band .micro{color:#bcd8d2}.cta-band .micro b{color:#fff}
+.cta-band .mini-fichas{display:flex;gap:12px;justify-content:center;margin-bottom:26px}
+.cta-band .mini-fichas img{width:74px;border-radius:8px;border:2px solid rgba(255,255,255,.25)}
+.cta-band .mini-fichas img:nth-child(2){transform:translateY(-8px)}
+
+/* Tudo o que recebe */
+.recebe-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:44px;align-items:start;margin-top:36px}
+.anotada{position:sticky;top:20px}
+.anotada .frame{position:relative;border-radius:14px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+.anotada img{width:100%}
+.pin{position:absolute;width:30px;height:30px;border-radius:50%;background:var(--orange);color:#fff;font-weight:800;font-size:.9rem;display:flex;align-items:center;justify-content:center;border:2.5px solid #fff;box-shadow:0 4px 10px rgba(0,0,0,.3);transform:translate(-50%,-50%)}
+.anotada figcaption{font-size:.86rem;color:var(--muted);margin-top:12px}
+.anotada figcaption b{color:var(--teal)}
+.recebe-list{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.recebe-item{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px}
+.recebe-item .num{display:inline-flex;width:28px;height:28px;border-radius:50%;background:var(--teal);color:#fff;font-weight:800;font-size:.88rem;align-items:center;justify-content:center;margin-bottom:10px}
+.recebe-item p{font-size:.93rem;color:var(--muted);margin-top:5px}
+
+/* Regiões */
+.regioes-sec{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.regioes-grid{display:grid;grid-template-columns:300px 1fr;gap:44px;align-items:center;margin-top:34px}
+.corpo{background:var(--mint);border-radius:var(--radius);padding:22px 10px 8px;text-align:center}
+.corpo svg{max-width:230px;width:100%;height:auto}
+.regiao-list{display:grid;grid-template-columns:1fr 1fr;gap:14px;list-style:none}
+.regiao-list li{display:flex;gap:12px;background:var(--cream);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.regiao-list .num{flex:0 0 auto;width:28px;height:28px;border-radius:50%;background:var(--orange);color:#fff;font-weight:800;font-size:.88rem;display:flex;align-items:center;justify-content:center}
+.regiao-list p{font-size:.9rem;color:var(--muted)}
+
+/* Bônus */
+.bonus-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(196px,1fr));gap:18px;margin-top:36px}
+.bonus-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+.bonus-visual{height:150px;display:flex;align-items:center;justify-content:center;padding:16px}
+.bonus-visual.v1{background:#e7f4ec}.bonus-visual.v2{background:var(--mint)}.bonus-visual.v3{background:var(--amber-bg)}.bonus-visual.v4{background:var(--orange-soft)}.bonus-visual.v5{background:#e9eefb}
+.bonus-body{padding:18px}
+.bonus-tag{display:inline-block;background:var(--orange);color:#fff;font-size:.7rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;border-radius:999px;padding:3px 10px;margin-bottom:9px}
+.bonus-body p{font-size:.92rem;color:var(--muted);margin-top:6px}
+.mini-phone{width:86px;background:#fff;border-radius:16px;border:2px solid #cfd8d2;padding:8px 7px;box-shadow:0 8px 18px rgba(7,51,47,.14)}
+.mini-phone .bal{background:#dcf3e3;border-radius:9px 9px 9px 2px;font-size:.55rem;line-height:1.35;padding:6px 7px;color:#23443a;margin-bottom:5px}
+.mini-phone .bal.b2{background:#f0f0ea;border-radius:9px 9px 2px 9px}
+.mini-doc{width:104px;background:#fff;border-radius:8px;box-shadow:0 8px 18px rgba(7,51,47,.14);padding:10px}
+.mini-doc .linha{height:6px;border-radius:3px;background:#e4ddcd;margin-bottom:6px}
+.mini-doc .linha.curta{width:62%}.mini-doc .linha.teal{background:var(--teal-2);width:78%}
+.mini-table{width:118px;background:#fff;border-radius:8px;box-shadow:0 8px 18px rgba(7,51,47,.14);padding:9px;font-size:.58rem;color:var(--muted)}
+.mini-table div{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid #eee3cd;padding:4px 0}
+.mini-table b{color:var(--teal)}
+.mini-planner{display:flex;gap:7px}
+.mini-planner .dia{width:44px;background:#fff;border-radius:9px;box-shadow:0 8px 18px rgba(7,51,47,.14);padding:8px 6px;text-align:center}
+.mini-planner .dia b{display:block;color:var(--orange);font-size:.72rem}
+.mini-planner .dia span{display:block;height:5px;border-radius:3px;background:#e4ddcd;margin-top:6px}
+.mini-chat{width:122px}
+.mini-chat .bal{background:#fff;border-radius:12px 12px 12px 3px;font-size:.6rem;line-height:1.4;padding:7px 9px;color:#33475e;box-shadow:0 6px 14px rgba(7,51,47,.12);margin-bottom:6px}
+.mini-chat .bal.r{background:var(--teal);color:#fff;border-radius:12px 12px 3px 12px;margin-left:22px}
+.solo-completo{margin-top:26px;background:var(--amber-bg);border:1px solid #ecd9a0;border-radius:12px;padding:15px 20px;text-align:center;font-weight:700;color:#6d5510}
+
+/* Planos */
+.planos-sec{background:linear-gradient(180deg,var(--cream) 0%,#f3ead9 100%)}
+.planos{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:880px;margin:40px auto 0;align-items:stretch}
+.plano{background:var(--paper);border:1.5px solid var(--line);border-radius:22px;padding:32px 30px;display:flex;flex-direction:column;position:relative}
+.plano.destaque{border:2.5px solid var(--orange);box-shadow:0 22px 44px rgba(224,82,31,.18)}
+.plano .selo{position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:var(--orange);color:#fff;font-weight:800;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:6px 18px;white-space:nowrap}
+.plano h3{font-size:1.35rem;color:var(--teal)}
+.plano .para-quem{color:var(--muted);font-size:.94rem;margin:6px 0 18px}
+.preco{display:flex;align-items:baseline;gap:6px;margin-bottom:4px}
+.preco .rs{font-size:1.15rem;font-weight:800;color:var(--muted)}
+.preco .valor{font-size:2.9rem;font-weight:900;letter-spacing:-.03em;line-height:1}
+.preco .unico{color:var(--muted);font-size:.9rem}
+.plano ul{list-style:none;display:grid;gap:11px;margin:20px 0 26px;flex:1}
+.plano li{display:flex;gap:10px;align-items:flex-start;font-size:.97rem}
+.plano .ck{color:var(--teal-2);font-weight:900;flex:0 0 auto}
+.plano li.nao{color:#9a8f76}
+.plano li.nao .ck{color:#c4b795}
+.plano .btn{width:100%}
+
+/* Garantia */
+.garantia-box{display:grid;grid-template-columns:190px 1fr;gap:38px;align-items:center;background:var(--paper);border:1.5px solid var(--line);border-radius:22px;padding:38px;max-width:900px;margin:0 auto}
+.selo-garantia{width:170px;height:170px;margin:0 auto;border-radius:50%;background:radial-gradient(circle at 35% 30%,#12806f,var(--teal) 65%);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-shadow:var(--shadow);border:5px dashed rgba(255,255,255,.55);outline:3px solid var(--teal)}
+.selo-garantia .dias{font-size:2.5rem;font-weight:900;line-height:1}
+.selo-garantia .txt{font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;margin-top:4px}
+
+/* Como funciona */
+.passos{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:38px}
+.passo{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:24px 20px;position:relative}
+.passo .num{width:42px;height:42px;border-radius:50%;background:var(--orange);color:#fff;font-size:1.2rem;font-weight:900;display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+.passo p{font-size:.93rem;color:var(--muted);margin-top:6px}
+.foto-maca{margin-top:34px;border-radius:var(--radius);box-shadow:var(--shadow);width:100%;aspect-ratio:21/9;object-fit:cover;object-position:center 38%}
+
+/* FAQ */
+.faq{max-width:820px;margin:34px auto 0;display:grid;gap:12px}
+.faq details{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:0 22px}
+.faq summary{cursor:pointer;font-weight:800;padding:18px 0;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.4rem;color:var(--orange);font-weight:900;flex:0 0 auto}
+.faq details[open] summary::after{content:"–"}
+.faq details p{padding:0 0 20px;color:var(--muted)}
+
+/* CTA final + rodapé */
+.final{background:var(--teal-dark);color:#eaf4f1;text-align:center}
+.final h2{color:#fff;max-width:760px;margin-left:auto;margin-right:auto}
+.final .lead{color:#bcd8d2;margin:0 auto 28px}
+.final .micro{color:#bcd8d2}.final .micro b{color:#fff}
+.final .mini-fichas{display:flex;gap:12px;justify-content:center;margin-bottom:30px}
+.final .mini-fichas img{width:82px;border-radius:8px;border:2px solid rgba(255,255,255,.25)}
+.final .mini-fichas img:nth-child(2){transform:translateY(-9px)}
+footer{background:#052723;color:#9dbcb4;font-size:.85rem;padding:38px 0 96px}
+footer p{max-width:900px;margin:0 auto 12px;text-align:center}
+footer a{color:#d7eae4}
+
+/* Barra fixa mobile */
+.sticky-cta{display:none;position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(255,253,248,.97);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom));align-items:center;gap:14px;box-shadow:0 -8px 24px rgba(7,51,47,.12)}
+.sticky-cta .p{font-size:.82rem;line-height:1.3;color:var(--muted)}
+.sticky-cta .p b{display:block;color:var(--ink);font-size:1rem}
+.sticky-cta .btn{flex:0 0 auto;white-space:nowrap;padding:13px 22px;font-size:.98rem}
+
+/* Lightbox */
+.lightbox{position:fixed;inset:0;z-index:100;background:rgba(5,32,29,.93);display:none;align-items:center;justify-content:center;padding:18px}
+.lightbox.aberto{display:flex}
+.lightbox figure{max-height:100%;display:flex;flex-direction:column;align-items:center;gap:10px}
+.lightbox img{max-height:calc(100vh - 110px);max-width:min(94vw,640px);border-radius:10px;overflow-y:auto}
+.lightbox figcaption{color:#eaf4f1;font-weight:700;text-align:center;font-size:.95rem}
+.lightbox .fechar{position:absolute;top:16px;right:16px;width:44px;height:44px;border-radius:50%;border:0;background:var(--orange);color:#fff;font-size:1.3rem;font-weight:900;cursor:pointer}
+.lightbox .nav{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;border:0;background:rgba(255,255,255,.16);color:#fff;font-size:1.5rem;cursor:pointer}
+.lightbox .nav.prev{left:12px}.lightbox .nav.next{right:12px}
+
+@media(max-width:900px){
+  section{padding:48px 0}
+  .hero-grid,.para-grid,.recebe-grid,.regioes-grid{grid-template-columns:1fr}
+  .mockup{min-height:470px;max-width:440px;margin:0 auto;width:100%}
+  .para-foto{aspect-ratio:16/11}
+  .anotada{position:static;max-width:460px;margin:0 auto}
+  .passos{grid-template-columns:1fr 1fr}
+  .corpo{max-width:320px;margin:0 auto;width:100%}
+}
+@media(max-width:640px){
+  .vs,.planos,.recebe-list,.regiao-list{grid-template-columns:1fr}
+  .garantia-box{grid-template-columns:1fr;text-align:center;padding:30px 22px}
+  .passos{grid-template-columns:1fr}
+  .ficha-card{flex-basis:78vw;max-width:300px}
+  .sticky-cta{display:flex}
+  .chip.c1{left:0}.chip.c2{right:0}
+  .foto-maca{aspect-ratio:4/3}
+  .lightbox .nav{display:none}
+}
+</style>
+<script>
+var PIXEL_ID='1193298806537836';
+if(PIXEL_ID){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init',PIXEL_ID);fbq('track','PageView');fbq('track','ViewContent',{content_name:'Protocolos Visuais de Liberação Miofascial',currency:'BRL',value:19.90});
+// InitiateCheckout ao clicar em qualquer botão que leva ao checkout
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-checkout]');if(a)fbq('track','InitiateCheckout',{currency:'BRL'});});}
+</script>
+</head>
+<body>
+
+<!-- 1. Barra superior -->
+<div class="topbar"><strong>Protocolos Visuais de Liberação Miofascial</strong> · Acesso imediato após a confirmação do pagamento</div>
+
+<!-- 2. Hero -->
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Para quem trabalha com as mãos — e precisa decidir em segundos</span>
+      <h1>Da queixa ao músculo de origem: um protocolo visual por dor, para usar ao lado da maca</h1>
+      <p class="sub">São <strong>120 protocolos visuais</strong> organizados pela queixa do cliente — “dor no pescoço”, “ombro que não levanta”, “lombar travada” — cada um com mapa de dor referida, músculo de origem, teste de reconhecimento e o passo a passo da liberação: onde palpar, quanta pressão, por quanto tempo. Você abre no celular, confere em segundos e volta para a maca sem quebrar o ritmo da sessão.</p>
+      <ul class="hero-bullets">
+        <li><span class="ck">✓</span>120 protocolos por queixa, em 10 regiões do corpo</li>
+        <li><span class="ck">✓</span>Mapa de dor referida + músculo de origem em cada ficha</li>
+        <li><span class="ck">✓</span>Pressão de 0 a 10, tempo e repetições — sem adivinhar</li>
+        <li><span class="ck">✓</span>No celular, no tablet ou impresso para a sala de atendimento</li>
+      </ul>
+      <a class="btn" href="#planos">Quero os 120 protocolos</a>
+      <p class="micro">Pagamento único · <b>Pix</b> ou cartão · Acesso imediato · Garantia de <b>7 dias</b></p>
+    </div>
+    <div class="mockup" aria-hidden="true">
+      <img class="sheet a" src="assets/amostras/01-ombro-infraespinhal.jpg" alt="">
+      <img class="sheet b" src="assets/amostras/03-lombar-quadrado-lombar.jpg" alt="">
+      <div class="phone"><img src="assets/amostras/02-pescoco-trapezio-elevador.jpg" alt="Ficha do protocolo de pescoço duro e dor cervical aberta no celular"></div>
+      <span class="chip c3">120 protocolos</span>
+      <span class="chip c1">Mapa de dor referida</span>
+      <span class="chip c2">Pressão 0–10 · tempo · repetições</span>
+    </div>
+  </div>
+</header>
+
+<!-- 3. Veja por dentro -->
+<section class="carousel-sec" id="por-dentro">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow">Amostras reais das fichas</span>
+      <h2>Veja por dentro: é assim que cada protocolo se apresenta</h2>
+      <p class="lead">Nada de texto corrido para ler no meio do atendimento. Cada queixa cabe em uma ficha visual: você bate o olho, reconhece o padrão e sabe onde colocar a mão.</p>
+    </div>
+    <div class="carousel" id="carousel">
+      <button class="ficha-card" data-idx="0"><span class="cap"><span class="reg">Ombro · Protocolo 01</span><span class="tit">Dor no ombro ao levantar o braço</span><span class="desc">Mapa de dor referida e músculo de origem (infraespinhal)</span></span><img src="assets/amostras/01-ombro-infraespinhal.jpg" alt="Ficha do protocolo: dor no ombro ao levantar o braço" loading="lazy"><span class="zoom">Toque para ampliar e ler a ficha</span></button>
+      <button class="ficha-card" data-idx="1"><span class="cap"><span class="reg">Pescoço e cervical · Protocolo 02</span><span class="tit">Pescoço duro e dor cervical</span><span class="desc">Trapézio superior e elevador da escápula: onde palpar</span></span><img src="assets/amostras/02-pescoco-trapezio-elevador.jpg" alt="Ficha do protocolo: pescoço duro e dor cervical" loading="lazy"><span class="zoom">Toque para ampliar e ler a ficha</span></button>
+      <button class="ficha-card" data-idx="2"><span class="cap"><span class="reg">Lombar · Protocolo 03</span><span class="tit">Dor lombar ao ficar em pé</span><span class="desc">Passo a passo com pressão, tempo e repetições</span></span><img src="assets/amostras/03-lombar-quadrado-lombar.jpg" alt="Ficha do protocolo: dor lombar ao ficar em pé" loading="lazy"><span class="zoom">Toque para ampliar e ler a ficha</span></button>
+      <button class="ficha-card" data-idx="3"><span class="cap"><span class="reg">Cabeça e pescoço · Protocolo 04</span><span class="tit">Dor de cabeça tensional e na têmpora</span><span class="desc">Sinais de alerta: quando não liberar e encaminhar</span></span><img src="assets/amostras/04-cabeca-suboccipitais.jpg" alt="Ficha do protocolo: dor de cabeça tensional e na têmpora" loading="lazy"><span class="zoom">Toque para ampliar e ler a ficha</span></button>
+      <button class="ficha-card" data-idx="4"><span class="cap"><span class="reg">Glúteo e perna · Protocolo 05</span><span class="tit">Dor no glúteo que desce pela perna</span><span class="desc">Teste de reconhecimento antes de liberar</span></span><img src="assets/amostras/05-gluteo-piriforme.jpg" alt="Ficha do protocolo: dor no glúteo que desce pela perna" loading="lazy"><span class="zoom">Toque para ampliar e ler a ficha</span></button>
+      <button class="ficha-card" data-idx="5"><span class="cap"><span class="reg">Panturrilha e pé · Protocolo 06</span><span class="tit">Panturrilha pesada e dor no calcanhar ao acordar</span><span class="desc">Como poupar seu polegar e seu punho na técnica</span></span><img src="assets/amostras/06-panturrilha-gastrocnemio-soleo.jpg" alt="Ficha do protocolo: panturrilha pesada e dor no calcanhar ao acordar" loading="lazy"><span class="zoom">Toque para ampliar e ler a ficha</span></button>
+    </div>
+    <div class="dots" id="dots" aria-hidden="true"><span class="on"></span><span></span><span></span><span></span><span></span><span></span></div>
+    <p class="hint">Deslize para ver as 6 amostras · toque em uma ficha para ler em tela cheia</p>
+  </div>
+</section>
+
+<!-- 4. Contraste -->
+<section>
+  <div class="wrap">
+    <span class="eyebrow">O intervalo que trava a sessão</span>
+    <h2>O problema não é a sua mão. É decidir de cabeça, no meio da sessão.</h2>
+    <p class="lead">Você sabe liberar. O que consome tempo — e confiança — é o intervalo entre a queixa do cliente e a primeira pressão: qual músculo gera essa dor? É referida de onde? Quanto tempo eu fico aqui? Aperto mais ou alivio? Os protocolos existem para encurtar esse intervalo.</p>
+    <div class="vs">
+      <div class="vs-col sem">
+        <h3>Sem um roteiro visual</h3>
+        <ul>
+          <li><span class="ic">✕</span>O cliente aponta onde dói e você trabalha só ali — mas a origem, muitas vezes, está em outro músculo</li>
+          <li><span class="ic">✕</span>Você tenta lembrar o padrão de dor referida de cabeça, entre um atendimento e outro</li>
+          <li><span class="ic">✕</span>Pressão e tempo no “acho que é isso”, sem referência para repetir o que funcionou</li>
+          <li><span class="ic">✕</span>Polegar e punho sobrecarregados porque a técnica vira força, não alavanca</li>
+          <li><span class="ic">✕</span>Sessão termina sem reavaliação clara para mostrar ao cliente o que mudou</li>
+        </ul>
+      </div>
+      <div class="vs-col com">
+        <h3>Com os Protocolos Visuais</h3>
+        <ul>
+          <li><span class="ic">✓</span>Você parte da queixa, vê o mapa de dor referida e vai direto ao músculo de origem</li>
+          <li><span class="ic">✓</span>Teste rápido de reconhecimento confirma se aquele padrão combina com o cliente à sua frente</li>
+          <li><span class="ic">✓</span>Pressão (0–10), tempo e repetições definidos na ficha — e ajustáveis à resposta do tecido</li>
+          <li><span class="ic">✓</span>Orientação de ergonomia em cada protocolo para poupar polegar e punho</li>
+          <li><span class="ic">✓</span>Reavaliação ao final da ficha: o mesmo teste, de novo, para você e o cliente verem a diferença</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. É para você se… -->
+<section style="padding-top:0">
+  <div class="wrap para-grid">
+    <img class="para-foto" src="assets/img/maos-liberacao.jpg" alt="Mãos de terapeuta aplicando pressão sustentada na região do pescoço e ombro de cliente na maca" loading="lazy">
+    <div>
+      <span class="eyebrow">É para você se…</span>
+      <h2>Feito para quem atende — não para quem só estuda</h2>
+      <ul class="para-list">
+        <li><strong>Você é massoterapeuta ou terapeuta manual</strong> e quer um roteiro rápido entre a queixa e a técnica, sem depender de decorar atlas.</li>
+        <li><strong>Você é fisioterapeuta</strong> e quer um apoio visual de liberação miofascial para complementar a conduta que você já define.</li>
+        <li><strong>Você é personal trainer</strong> e trabalha mobilidade e liberação com seus alunos, dentro do seu escopo de atuação.</li>
+        <li><strong>Você é estudante</strong> da área e quer enxergar, em fichas práticas, como os padrões de dor referida aparecem no atendimento real.</li>
+        <li><strong>Você atende em sequência</strong> e precisa decidir rápido, padronizar a sessão e registrar o que fez sem perder tempo.</li>
+      </ul>
+      <p class="scope-note">Os protocolos são material de apoio educacional e de organização do atendimento. Eles não substituem sua formação, sua avaliação profissional nem o encaminhamento quando o caso pede outro profissional — pelo contrário: cada ficha traz os sinais de alerta para você reconhecer esse momento.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 6. CTA intermediário -->
+<div class="cta-band">
+  <div class="wrap">
+    <div class="mini-fichas" aria-hidden="true">
+      <img src="assets/amostras/04-cabeca-suboccipitais.jpg" alt="">
+      <img src="assets/amostras/01-ombro-infraespinhal.jpg" alt="">
+      <img src="assets/amostras/05-gluteo-piriforme.jpg" alt="">
+    </div>
+    <h2>120 queixas. 10 regiões. Uma ficha para cada uma.</h2>
+    <a class="btn" href="#planos">Ver os planos</a>
+    <p class="micro">Essencial <b>R$ 19,90</b> · Completo <b>R$ 27,90</b> — pagamento único, acesso imediato</p>
+  </div>
+</div>
+
+<!-- 7. Tudo o que você recebe -->
+<section>
+  <div class="wrap">
+    <span class="eyebrow">Conteúdo completo</span>
+    <h2>Tudo o que você recebe nos 120 protocolos</h2>
+    <p class="lead">Cada protocolo segue a mesma estrutura visual, para você não reaprender a ler a ficha a cada queixa nova. Mudou a dor, o caminho é o mesmo: queixa → mapa → origem → teste → liberação → reavaliação.</p>
+    <div class="recebe-grid">
+      <figure class="anotada">
+        <div class="frame">
+          <img src="assets/amostras/01-ombro-infraespinhal.jpg" alt="Ficha real do protocolo de ombro com os elementos numerados" loading="lazy">
+          <span class="pin" style="left:88%;top:19%">1</span>
+          <span class="pin" style="left:88%;top:33%">2</span>
+          <span class="pin" style="left:88%;top:45%">3</span>
+          <span class="pin" style="left:92%;top:62%">4</span>
+          <span class="pin" style="left:50%;top:87%">5</span>
+        </div>
+        <figcaption><b>1</b> Mapa de dor referida · <b>2</b> Músculo de origem e onde palpar · <b>3</b> Teste de reconhecimento · <b>4</b> Pressão, tempo e repetições · <b>5</b> Sinais de alerta e reavaliação — em todas as 120 fichas.</figcaption>
+      </figure>
+      <div class="recebe-list">
+        <div class="recebe-item"><span class="num">1</span><h3>120 protocolos organizados por queixa</h3><p>Você procura pela dor que o cliente relatou — não pelo nome do músculo. O índice parte do sintoma, como acontece na maca.</p></div>
+        <div class="recebe-item"><span class="num">2</span><h3>10 regiões do corpo</h3><p>Da cabeça/mandíbula ao tornozelo/pé (lista completa na próxima seção), para cobrir as queixas mais comuns do atendimento manual.</p></div>
+        <div class="recebe-item"><span class="num">3</span><h3>Mapa de dor referida em cada ficha</h3><p>O desenho da área onde a dor costuma ser sentida, para você comparar com o que o cliente apontou — e perceber quando a origem está longe do local da dor.</p></div>
+        <div class="recebe-item"><span class="num">4</span><h3>Músculo de origem + onde palpar</h3><p>Qual músculo (ou grupo) costuma gerar aquele padrão e onde exatamente posicionar os dedos para encontrá-lo.</p></div>
+        <div class="recebe-item"><span class="num">5</span><h3>Teste de reconhecimento</h3><p>Uma manobra rápida — movimento, palpação ou pergunta — para checar se o padrão da ficha combina com o cliente à sua frente antes de liberar.</p></div>
+        <div class="recebe-item"><span class="num">6</span><h3>Passo a passo da liberação</h3><p>Posição do cliente, posição das suas mãos, pressão numa escala de 0 a 10, tempo por ponto e número de repetições. Referência clara, ajustável à resposta de cada pessoa.</p></div>
+        <div class="recebe-item"><span class="num">7</span><h3>Como poupar seu polegar e seu punho</h3><p>Alternativas de contato (nó dos dedos, antebraço, cotovelo, ferramenta) e ajustes de alavanca para você atender o dia inteiro sem pagar com as próprias articulações.</p></div>
+        <div class="recebe-item"><span class="num">8</span><h3>Sinais de alerta e encaminhamento</h3><p>Os sinais de alerta de cada região: quando não liberar, quando interromper e quando encaminhar para avaliação médica ou de outro profissional.</p></div>
+        <div class="recebe-item"><span class="num">9</span><h3>Reavaliação ao final</h3><p>Repita o teste inicial e compare. É assim que você sabe — e mostra ao cliente — se a sessão mudou alguma coisa.</p></div>
+        <div class="recebe-item"><span class="num">10</span><h3>No celular, no tablet ou impresso</h3><p>Arquivos digitais para consultar ao lado da maca, salvar no aparelho e imprimir as fichas que você mais usa para deixar na sala.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. As 10 regiões -->
+<section class="regioes-sec">
+  <div class="wrap">
+    <span class="eyebrow">Índice do conteúdo</span>
+    <h2>As 10 regiões — e o tipo de queixa que você encontra em cada uma</h2>
+    <div class="regioes-grid">
+      <div class="corpo" aria-hidden="true">
+        <svg viewBox="0 0 200 420" role="img" aria-label="Mapa corporal com as 10 regiões numeradas">
+          <circle cx="100" cy="34" r="24" fill="#f3ead9" stroke="#0b4f4a" stroke-width="2.5"/>
+          <path d="M72 66 Q100 54 128 66 L136 150 Q138 178 128 196 L124 300 L118 398 Q117 410 106 410 Q96 410 95 398 L92 300 L88 398 Q87 410 77 410 Q66 410 65 398 L58 300 L52 196 Q42 178 44 150 L52 66 Q62 60 72 66 Z" fill="#f3ead9" stroke="#0b4f4a" stroke-width="2.5" stroke-linejoin="round"/>
+          <path d="M52 74 L26 168 Q22 184 32 188 Q42 192 46 176 L58 118 Z" fill="#f3ead9" stroke="#0b4f4a" stroke-width="2.5" stroke-linejoin="round"/>
+          <path d="M148 74 L174 168 Q178 184 168 188 Q158 192 154 176 L142 118 Z" fill="#f3ead9" stroke="#0b4f4a" stroke-width="2.5" stroke-linejoin="round"/>
+          <g font-family="inherit" font-size="12" font-weight="800" fill="#fff" text-anchor="middle">
+            <circle cx="100" cy="30" r="11" fill="#e0521f"/><text x="100" y="35">1</text>
+            <circle cx="100" cy="62" r="11" fill="#e0521f"/><text x="100" y="67">2</text>
+            <circle cx="142" cy="86" r="11" fill="#e0521f"/><text x="142" y="91">3</text>
+            <circle cx="36" cy="150" r="11" fill="#e0521f"/><text x="36" y="155">4</text>
+            <circle cx="164" cy="190" r="11" fill="#e0521f"/><text x="164" y="195">5</text>
+            <circle cx="100" cy="118" r="11" fill="#e0521f"/><text x="100" y="123">6</text>
+            <circle cx="100" cy="176" r="11" fill="#e0521f"/><text x="100" y="181">7</text>
+            <circle cx="126" cy="214" r="11" fill="#e0521f"/><text x="126" y="219">8</text>
+            <circle cx="76" cy="290" r="11" fill="#e0521f"/><text x="76" y="295">9</text>
+            <circle cx="112" cy="372" r="11" fill="#e0521f"/><text x="112" y="377">10</text>
+          </g>
+        </svg>
+      </div>
+      <ol class="regiao-list">
+        <li><span class="num">1</span><div><h3>Cabeça e mandíbula</h3><p>Dor de cabeça de origem muscular, tensão na mandíbula, dor ao mastigar</p></div></li>
+        <li><span class="num">2</span><div><h3>Pescoço e cervical</h3><p>Pescoço travado, dor que irradia para o ombro, tensão ao fim do dia</p></div></li>
+        <li><span class="num">3</span><div><h3>Ombro</h3><p>Dor ao levantar o braço, dor noturna ao deitar sobre o ombro, rigidez</p></div></li>
+        <li><span class="num">4</span><div><h3>Braço e cotovelo</h3><p>Dor no cotovelo ao segurar peso, tensão no antebraço</p></div></li>
+        <li><span class="num">5</span><div><h3>Punho e mão</h3><p>Formigamento, dor ao digitar, perda de força na pegada</p></div></li>
+        <li><span class="num">6</span><div><h3>Costas (torácica)</h3><p>Dor entre as escápulas, tensão ao respirar fundo, “nó” nas costas</p></div></li>
+        <li><span class="num">7</span><div><h3>Lombar</h3><p>Lombar travada, dor ao levantar da cadeira, rigidez matinal</p></div></li>
+        <li><span class="num">8</span><div><h3>Quadril e glúteo</h3><p>Dor no glúteo ao sentar, dor que desce pela perna, quadril rígido</p></div></li>
+        <li><span class="num">9</span><div><h3>Coxa e joelho</h3><p>Dor ao redor do joelho, tensão na lateral da coxa, dor ao subir escada</p></div></li>
+        <li><span class="num">10</span><div><h3>Perna, tornozelo e pé</h3><p>Panturrilha tensa, dor na sola do pé ao acordar, tornozelo rígido</p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- 9. Bônus do Completo -->
+<section>
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow">Só no plano Completo</span>
+      <h2>No plano Completo, você leva também estes 5 bônus</h2>
+      <p class="lead">Os bônus resolvem o que acontece antes e depois da liberação: avaliar rápido, explicar para o cliente, planejar as próximas sessões e fazer o cliente voltar. <strong>Eles fazem parte apenas do plano Completo</strong> — o Essencial traz os 120 protocolos, sem os bônus.</p>
+    </div>
+    <div class="bonus-grid">
+      <article class="bonus-card">
+        <div class="bonus-visual v1" aria-hidden="true"><div class="mini-phone"><div class="bal">Cuidados de hoje: água, movimento leve e nada de esforço pesado 💧</div><div class="bal b2">Se a dor voltar forte, me chama por aqui.</div></div></div>
+        <div class="bonus-body"><span class="bonus-tag">Bônus 1 · Completo</span><h3>Fichas para enviar ao cliente</h3><p>Versões resumidas e em linguagem simples das orientações pós-sessão, prontas para enviar pelo WhatsApp ou imprimir e entregar na saída: o que esperar nas próximas horas, cuidados em casa e quando procurar reavaliação.</p></div>
+      </article>
+      <article class="bonus-card">
+        <div class="bonus-visual v2" aria-hidden="true"><svg width="74" height="118" viewBox="0 0 200 420"><circle cx="100" cy="34" r="24" fill="#fff" stroke="#0b4f4a" stroke-width="6"/><path d="M72 66 Q100 54 128 66 L136 150 Q138 178 128 196 L124 300 L118 398 Q117 410 106 410 Q96 410 95 398 L92 300 L88 398 Q87 410 77 410 Q66 410 65 398 L58 300 L52 196 Q42 178 44 150 L52 66 Q62 60 72 66 Z" fill="#fff" stroke="#0b4f4a" stroke-width="6" stroke-linejoin="round"/><circle cx="128" cy="92" r="17" fill="#e0521f" opacity=".85"/><circle cx="96" cy="180" r="14" fill="#e0521f" opacity=".6"/></svg></div>
+        <div class="bonus-body"><span class="bonus-tag">Bônus 2 · Completo</span><h3>Avaliação expressa com mapa corporal</h3><p>Um roteiro de poucos minutos para o início da sessão: o cliente marca onde dói no mapa corporal, você registra intensidade e histórico rápido — e já sai dali sabendo quais protocolos abrir.</p></div>
+      </article>
+      <article class="bonus-card">
+        <div class="bonus-visual v3" aria-hidden="true"><div class="mini-table"><div><span>Dor no ombro</span><b>Prot. 01</b></div><div><span>Pescoço duro</span><b>Prot. 02</b></div><div><span>Lombar travada</span><b>Prot. 03</b></div><div style="border:0"><span>Dor de cabeça</span><b>Prot. 04</b></div></div></div>
+        <div class="bonus-body"><span class="bonus-tag">Bônus 3 · Completo</span><h3>Índice dor → músculo → protocolo</h3><p>A tabela de consulta rápida que liga cada queixa ao músculo de origem provável e ao número do protocolo. Para encontrar a ficha certa em segundos, mesmo com o cliente já na maca.</p></div>
+      </article>
+      <article class="bonus-card">
+        <div class="bonus-visual v4" aria-hidden="true"><div class="mini-planner"><div class="dia"><b>Sessão 1</b><span></span><span></span><span style="width:70%"></span></div><div class="dia"><b>Sessão 2</b><span></span><span></span><span style="width:70%"></span></div><div class="dia"><b>Sessão 3</b><span></span><span></span><span style="width:70%"></span></div></div></div>
+        <div class="bonus-body"><span class="bonus-tag">Bônus 4 · Completo</span><h3>Planos de 3 sessões das queixas mais comuns</h3><p>Sequências prontas de três sessões para as queixas que mais aparecem no atendimento: o que priorizar na primeira, o que progredir na segunda e como fechar e reavaliar na terceira.</p></div>
+      </article>
+      <article class="bonus-card">
+        <div class="bonus-visual v5" aria-hidden="true"><div class="mini-chat"><div class="bal">“A dor era no ombro, mas a origem estava nas costas…”</div><div class="bal r">“Faz sentido! E quando eu volto?”</div></div></div>
+        <div class="bonus-body"><span class="bonus-tag">Bônus 5 · Completo</span><h3>Scripts de explicação e reagendamento</h3><p>Frases prontas e honestas para explicar ao cliente o que você encontrou, por que a origem da dor nem sempre é onde dói, e como propor a próxima sessão sem pressão e sem promessa de cura.</p></div>
+      </article>
+    </div>
+    <p class="solo-completo">Os 5 bônus estão incluídos <u>somente no plano Completo</u> (R$ 27,90). O plano Essencial (R$ 19,90) traz os 120 protocolos, sem os bônus.</p>
+  </div>
+</section>
+
+<!-- 10. Planos -->
+<section class="planos-sec" id="planos">
+  <div class="wrap center">
+    <span class="eyebrow">Planos e preços</span>
+    <h2>Escolha como quer começar</h2>
+    <p class="lead">Pagamento único nos dois planos. Sem mensalidade, sem renovação automática. A diferença é simples: o Essencial traz os 120 protocolos; o Completo traz os protocolos <strong>mais os 5 bônus</strong>.</p>
+    <div class="planos" style="text-align:left">
+      <article class="plano">
+        <h3>Essencial</h3>
+        <p class="para-quem">Os 120 protocolos completos, para usar ao lado da maca.</p>
+        <div class="preco"><span class="rs">R$</span><span class="valor">19,90</span><span class="unico">pagamento único</span></div>
+        <ul>
+          <li><span class="ck">✓</span>120 protocolos visuais por queixa</li>
+          <li><span class="ck">✓</span>10 regiões do corpo</li>
+          <li><span class="ck">✓</span>Mapa de dor referida, músculo de origem e teste em cada ficha</li>
+          <li><span class="ck">✓</span>Passo a passo com pressão 0–10, tempo e repetições</li>
+          <li><span class="ck">✓</span>Sinais de alerta e orientação de encaminhamento</li>
+          <li><span class="ck">✓</span>Acesso digital imediato (celular, tablet, imprimir)</li>
+          <li class="nao"><span class="ck">✕</span>5 bônus — não incluídos neste plano</li>
+        </ul>
+        <!-- CHECKOUT ESSENCIAL: substituir o href="#" pelo link de checkout do plano Essencial -->
+        <a class="btn teal" href="https://forteseditora.online/checkout/?o=miofascial_essencial" data-checkout="essencial">Quero o Essencial</a>
+      </article>
+      <article class="plano destaque">
+        <span class="selo">Mais completo · com os 5 bônus</span>
+        <h3>Completo</h3>
+        <p class="para-quem">Tudo do Essencial, mais os materiais de avaliação, cliente e reagendamento.</p>
+        <div class="preco"><span class="rs">R$</span><span class="valor">27,90</span><span class="unico">pagamento único</span></div>
+        <ul>
+          <li><span class="ck">✓</span><span><strong>Tudo do Essencial</strong> — os 120 protocolos nas 10 regiões</span></li>
+          <li><span class="ck">✓</span>Bônus 1 — Fichas para enviar ao cliente (WhatsApp/imprimir)</li>
+          <li><span class="ck">✓</span>Bônus 2 — Avaliação expressa com mapa corporal</li>
+          <li><span class="ck">✓</span>Bônus 3 — Índice dor → músculo → protocolo</li>
+          <li><span class="ck">✓</span>Bônus 4 — Planos de 3 sessões das queixas mais comuns</li>
+          <li><span class="ck">✓</span>Bônus 5 — Scripts de explicação e reagendamento</li>
+        </ul>
+        <!-- CHECKOUT COMPLETO: substituir o href="#" pelo link de checkout do plano Completo -->
+        <a class="btn" href="https://forteseditora.online/checkout/?o=miofascial_completo" data-checkout="completo">Quero o Completo com os bônus</a>
+      </article>
+    </div>
+    <p class="micro" style="margin-top:24px"><b>Pix</b> ou cartão de crédito · Acesso liberado logo após a confirmação do pagamento · Garantia incondicional de <b>7 dias</b></p>
+  </div>
+</section>
+
+<!-- 11. Garantia -->
+<section style="padding-top:8px">
+  <div class="wrap">
+    <div class="garantia-box">
+      <div class="selo-garantia" aria-hidden="true"><span class="dias">7</span><span class="txt">dias de<br>garantia</span></div>
+      <div>
+        <span class="eyebrow">Garantia incondicional</span>
+        <h2>Você tem 7 dias para decidir com calma</h2>
+        <p class="lead">Compre, baixe os protocolos e use nas suas sessões. Se dentro de <strong>7 dias</strong> você concluir que o material não serve para o seu atendimento, basta pedir o reembolso pelo canal de suporte e devolvemos <strong>100% do valor pago</strong> — sem formulário de justificativa, sem letra miúda. O risco de experimentar é nosso, não seu.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 12. Como funciona -->
+<section style="padding-top:8px">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow">Como funciona</span>
+      <h2>Do pagamento à maca em 4 passos</h2>
+    </div>
+    <div class="passos">
+      <div class="passo"><span class="num">1</span><h3>Você escolhe o plano e paga</h3><p>Pix ou cartão, pagamento único. Nada de assinatura escondida.</p></div>
+      <div class="passo"><span class="num">2</span><h3>O acesso chega na hora</h3><p>Confirmado o pagamento, você recebe as instruções de acesso e já pode baixar os arquivos.</p></div>
+      <div class="passo"><span class="num">3</span><h3>Você abre a ficha da queixa</h3><p>No celular ou tablet ao lado da maca: mapa, origem, teste e passo a passo em uma tela só.</p></div>
+      <div class="passo"><span class="num">4</span><h3>Você imprime o que mais usa</h3><p>As fichas das queixas mais comuns podem ficar impressas na sala — e as fichas do cliente (plano Completo) vão direto para o WhatsApp dele.</p></div>
+    </div>
+    <img class="foto-maca" src="assets/img/celular-ao-lado-da-maca.jpg" alt="Terapeuta consultando o celular ao lado da maca antes de iniciar o atendimento" loading="lazy">
+  </div>
+</section>
+
+<!-- 13. FAQ -->
+<section style="padding-top:8px">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow">Dúvidas</span>
+      <h2>Perguntas frequentes</h2>
+    </div>
+    <div class="faq">
+      <details open><summary>Preciso ter experiência para usar os protocolos?</summary><p>Não é preciso ser especialista em liberação miofascial, mas é preciso ter formação na sua área de atuação. As fichas foram desenhadas para serem lidas em segundos por quem já atende: elas organizam a decisão (onde palpar, quanta pressão, por quanto tempo), mas não ensinam a profissão do zero.</p></details>
+      <details><summary>Sou estudante. Serve para mim?</summary><p>Serve como material de estudo aplicado: você enxerga como os padrões de dor referida aparecem em queixas reais e como uma sessão se organiza. Use para estudar e para praticar dentro do que a sua formação e a sua supervisão permitem — o material não autoriza atuação fora do seu escopo.</p></details>
+      <details><summary>O produto é físico ou digital?</summary><p>100% digital. Você recebe os arquivos para usar no celular e no tablet e pode imprimir as fichas que quiser. Não há envio pelos Correios nem custo de frete.</p></details>
+      <details><summary>Como recebo o acesso depois de pagar?</summary><p>Logo após a confirmação do pagamento (no Pix, em geral em poucos minutos), você recebe as instruções de acesso no e-mail cadastrado na compra. Guarde esse e-mail: é por ele que você baixa e recupera o material.</p></details>
+      <details><summary>O acesso é vitalício?</summary><p>Sim: pagamento único, sem mensalidade e sem renovação. Os arquivos baixados ficam com você. Recomendamos salvar uma cópia de segurança no seu aparelho ou nuvem pessoal.</p></details>
+      <details><summary>Posso imprimir as fichas?</summary><p>Pode — e a ideia é essa para as queixas que você mais atende. Imprima em tamanho legível, plastifique se quiser deixar na sala e reimprima quando desgastar. O uso é pessoal/profissional seu; não é permitida a revenda ou distribuição do material.</p></details>
+      <details><summary>Isso substitui minha formação ou uma avaliação profissional?</summary><p>Não. Os protocolos são apoio educacional e de organização do atendimento. Eles não substituem sua formação, sua avaliação de cada cliente, nem o encaminhamento quando há sinais de alerta — cada ficha traz os sinais de alerta justamente para você reconhecer quando o caso não é de liberação.</p></details>
+      <details><summary>A ficha mostra a causa exata da dor do meu cliente?</summary><p>Não — e desconfie de quem promete isso. Cada protocolo apresenta o padrão de dor referida mais associado àquela queixa na literatura clássica dos pontos-gatilho (Travell &amp; Simons) e o músculo de origem mais provável, com um teste para você verificar se o padrão combina com a pessoa à sua frente. Quem confirma, ajusta ou descarta a hipótese é você, avaliando o cliente real.</p></details>
+      <details><summary>E se o cliente piorar ou a dor não melhorar?</summary><p>Interrompa a técnica, reavalie e siga as orientações de sinais de alerta da ficha, incluindo encaminhar para avaliação médica ou de outro profissional quando indicado. Dor que persiste, piora ou vem com sinais de alerta não se resolve apertando mais forte.</p></details>
+      <details><summary>Posso usar com todos os meus clientes?</summary><p>Use dentro do seu escopo profissional e do bom senso clínico: há situações em que a liberação é contraindicada ou exige cautela (as fichas indicam as principais). Na dúvida sobre um caso específico, a decisão é da sua avaliação — e, se necessário, do encaminhamento.</p></details>
+      <details><summary>E se eu não gostar? Como funciona a garantia?</summary><p>Você tem <strong>7 dias</strong> a partir da compra para pedir reembolso total pelo canal de suporte, sem precisar justificar. Devolvemos 100% do valor pago pelo mesmo meio de pagamento, conforme os prazos da operadora/banco.</p></details>
+      <details><summary>Quais são as formas de pagamento?</summary><p>Pix e cartão de crédito, em pagamento único. No Pix, a liberação do acesso costuma ser a mais rápida.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- 14. CTA final -->
+<section class="final">
+  <div class="wrap">
+    <div class="mini-fichas" aria-hidden="true">
+      <img src="assets/amostras/02-pescoco-trapezio-elevador.jpg" alt="">
+      <img src="assets/amostras/06-panturrilha-gastrocnemio-soleo.jpg" alt="">
+      <img src="assets/amostras/03-lombar-quadrado-lombar.jpg" alt="">
+    </div>
+    <h2>Na próxima sessão, comece pela queixa — e chegue ao músculo certo</h2>
+    <p class="lead">120 protocolos visuais, 10 regiões, um caminho claro da dor relatada à liberação — no celular, ao lado da maca.</p>
+    <a class="btn" href="#planos">Quero os Protocolos Visuais</a>
+    <p class="micro">Essencial <b>R$ 19,90</b> · Completo <b>R$ 27,90</b> · Pagamento único · Pix ou cartão · Garantia de <b>7 dias</b></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><strong style="color:#eaf4f1">Protocolos Visuais de Liberação Miofascial</strong> é um material educacional de apoio ao atendimento manual. Não é um curso de formação, não habilita o exercício de nenhuma profissão e não substitui avaliação, diagnóstico ou tratamento por profissional habilitado. Os padrões de dor referida apresentados seguem a literatura clássica de pontos-gatilho (Travell &amp; Simons) e devem ser confirmados na avaliação individual de cada cliente. Em caso de sinais de alerta, encaminhe para avaliação médica.</p>
+    <p>Suporte: <a href="mailto:suporte@forteseditora.online">suporte@forteseditora.online</a></p>
+  </div>
+</footer>
+
+<!-- Barra fixa (celular) -->
+<div class="sticky-cta">
+  <div class="p"><b>R$ 19,90 – R$ 27,90</b>Pix · acesso imediato · garantia de 7 dias</div>
+  <a class="btn" href="#planos">Ver os planos</a>
+</div>
+
+<!-- Lightbox das amostras -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Ficha ampliada">
+  <button class="fechar" id="lbFechar" aria-label="Fechar">✕</button>
+  <button class="nav prev" id="lbPrev" aria-label="Ficha anterior">‹</button>
+  <figure>
+    <img id="lbImg" src="" alt="">
+    <figcaption id="lbCap"></figcaption>
+  </figure>
+  <button class="nav next" id="lbNext" aria-label="Próxima ficha">›</button>
+</div>
+
+<script>
+(function(){
+  var cards=[].slice.call(document.querySelectorAll('.ficha-card'));
+  var lb=document.getElementById('lightbox'), lbImg=document.getElementById('lbImg'), lbCap=document.getElementById('lbCap');
+  var atual=0;
+  function abrir(i){
+    atual=(i+cards.length)%cards.length;
+    var img=cards[atual].querySelector('img');
+    var tit=cards[atual].querySelector('.tit').textContent;
+    var reg=cards[atual].querySelector('.reg').textContent;
+    lbImg.src=img.src; lbImg.alt=img.alt;
+    lbCap.textContent=reg+' — '+tit+'  ('+(atual+1)+' de '+cards.length+')';
+    lb.classList.add('aberto'); document.body.style.overflow='hidden';
+  }
+  function fechar(){ lb.classList.remove('aberto'); document.body.style.overflow=''; }
+  cards.forEach(function(c){ c.addEventListener('click',function(){ abrir(parseInt(c.dataset.idx,10)); }); });
+  document.getElementById('lbFechar').addEventListener('click',fechar);
+  document.getElementById('lbPrev').addEventListener('click',function(e){e.stopPropagation();abrir(atual-1);});
+  document.getElementById('lbNext').addEventListener('click',function(e){e.stopPropagation();abrir(atual+1);});
+  lb.addEventListener('click',function(e){ if(e.target===lb) fechar(); });
+  document.addEventListener('keydown',function(e){
+    if(!lb.classList.contains('aberto'))return;
+    if(e.key==='Escape')fechar();
+    if(e.key==='ArrowLeft')abrir(atual-1);
+    if(e.key==='ArrowRight')abrir(atual+1);
+  });
+  // Indicador do carrossel
+  var car=document.getElementById('carousel'), dots=[].slice.call(document.querySelectorAll('#dots span'));
+  car.addEventListener('scroll',function(){
+    var w=cards[0].offsetWidth+18, i=Math.round(car.scrollLeft/w);
+    dots.forEach(function(d,j){ d.classList.toggle('on',j===Math.min(i,dots.length-1)); });
+  },{passive:true});
+})();
+</script>
+<script>
+/* Origem do clique: repassa UTMs e fbclid ao checkout e informa por qual botão a pessoa foi (via). Só informativo. */
+(function(){
+  var K=['utm_source','utm_medium','utm_campaign','utm_content','utm_term','utm_id','utm_placement','fbclid'],o={};
+  try{
+    var q=new URLSearchParams(location.search);
+    K.forEach(function(k){var v=q.get(k);if(v)o[k]=v.slice(0,200);});
+    if(Object.keys(o).length)sessionStorage.setItem('origem_miofascial',JSON.stringify(o));
+    else{var s=sessionStorage.getItem('origem_miofascial');if(s)o=JSON.parse(s)||{};}
+  }catch(e){}
+  var lref='';
+  try{var r=new URL(document.referrer);if(r.host!==location.host)lref=(r.host+r.pathname).slice(0,150);}catch(e){}
+  [].forEach.call(document.querySelectorAll('a[href*="forteseditora.online/checkout"]'),function(a){
+    try{
+      var u=new URL(a.href);
+      Object.keys(o).forEach(function(k){u.searchParams.set(k,o[k]);});
+      u.searchParams.set('via','botao');
+      if(lref)u.searchParams.set('lref',lref);
+      a.href=u.toString();
+    }catch(e){}
+  });
+})();
+</script></body>
+</html>
